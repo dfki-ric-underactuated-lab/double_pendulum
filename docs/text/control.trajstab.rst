@@ -12,3 +12,4 @@ eventually deviate from the nominal trajectory.
 
    control.trajstab.tvlqr.rst
    control.trajstab.riccati.rst
+   control.trajstab.two_phase.rst

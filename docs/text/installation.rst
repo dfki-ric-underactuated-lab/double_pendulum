@@ -92,6 +92,12 @@ If you want to install all dependencies for all controllers do::
     cd src/python
     pip install .[all]
 
+To regenerate the two-phase TVLQR trajectories with IPOPT, install the
+optional CasADi package. The controller can use the supplied trajectories
+without it::
+
+    pip install casadi
+
 Partial Installations
 ---------------------
 
