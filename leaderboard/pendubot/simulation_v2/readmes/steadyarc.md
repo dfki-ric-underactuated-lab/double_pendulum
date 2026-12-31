@@ -16,4 +16,4 @@ python calculate_leaderboard_score.py con_steadyarc.py
 
 Our local run of the V2 script at commit `1e8544e67f3da72a51ee52fbbb278e131ce2a43f` recorded a successful swing at 1.266 s and a score of 0.7004516684340452. The table displays scores rounded to three decimal places. These numbers describe the nominal simulation. The controller has not been evaluated on hardware.
 
-RadarAI (yangyuwen-bri) developed this controller with AI assistance. See `docs/text/steadyarc.rst` for the optimization and feedback design.
+ZeeLin Gopt (yangyuwen-bri) developed this controller with AI assistance. See `docs/text/steadyarc.rst` for the optimization and feedback design.

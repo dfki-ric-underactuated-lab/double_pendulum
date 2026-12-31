@@ -49,4 +49,4 @@ Use a clean checkout to force a fresh run.
 
 Contributed by ``yangyuwen-bri``.
 
-RadarAI developed the trajectory, controller and local verification using OpenAI Codex.
+ZeeLin Gopt developed the trajectory, controller and local verification using OpenAI Codex.

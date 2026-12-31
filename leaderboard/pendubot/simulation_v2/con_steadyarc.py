@@ -1,6 +1,6 @@
 """SteadyArc, a simulation-only Pendubot swing-up and balancing controller.
 
-RadarAI (yangyuwen-bri). AI-generated controller for the simulation V2 track.
+ZeeLin Gopt (yangyuwen-bri). AI-generated controller for the simulation V2 track.
 """
 
 import numpy as np

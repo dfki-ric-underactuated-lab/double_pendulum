@@ -1,6 +1,6 @@
 # Low-work swing for the V2 Acrobot simulation
 
-**Contributor** [yangyuwen-bri](https://github.com/yangyuwen-bri). RadarAI developed the trajectory, controller and local verification using OpenAI Codex.
+**Contributor** [yangyuwen-bri](https://github.com/yangyuwen-bri). ZeeLin Gopt developed the trajectory, controller and local verification using OpenAI Codex.
 
 The controller applies torque to the elbow only. It follows a 3.4 s swing and then holds the upright equilibrium with state feedback. This entry targets the nominal Acrobot simulation only.
 
